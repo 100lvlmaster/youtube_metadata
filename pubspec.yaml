@@ -10,8 +10,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  http: ^0.13.1 # To make the http request
-  html: ^0.15.0 # parse html
+  http: ^1.5.0 # To make the http request
+  html: ^0.15.6 # parse html
 
 dev_dependencies:
   flutter_test:
